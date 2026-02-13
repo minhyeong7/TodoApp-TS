@@ -8,6 +8,7 @@ interface TodoListProps{
 
 }
 
+// 한 일들 정렬
 export default function TodoList({todos, onCompletedChange, onDelete} : TodoListProps){
 
     const todosSorted = todos.sort((a,b) => {
@@ -18,15 +19,22 @@ export default function TodoList({todos, onCompletedChange, onDelete} : TodoList
         return a.completed ? 1 : -1;
     })
     return(
-        <div className="space-y-2">
-                    {todosSorted.map(todo => (
-                       <TodoItem 
-                       key={todo.id} 
-                       todo = {todo} 
-                       onCompletedChange={onCompletedChange} 
-                       onDelete={onDelete}
-                       />
-                    ))}
-        </div>
+
+        <>
+            {todosSorted.length ===0 ? (
+                <p className="text-center text-gray-400">아직 일정이 없습니다</p>
+            ) :  <div className="space-y-2">
+                {todosSorted.map(todo => (
+                    <TodoItem
+                        key={todo.id}
+                        todo={todo}
+                        onCompletedChange={onCompletedChange}
+                        onDelete={onDelete}
+                    />
+                ))}
+            </div>
+            }
+        </>
+        
     )
 }

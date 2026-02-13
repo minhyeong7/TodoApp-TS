@@ -8,6 +8,7 @@ export default function AddTodoForm({onSubmit} : AddTodoFormProps){
 
     const [input,setInput] = useState('');
 
+    // 추가 버튼
     function handleSubmit(e: React.FormEvent<HTMLFormElement>){
         e.preventDefault();
        
