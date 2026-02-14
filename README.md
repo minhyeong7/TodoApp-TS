@@ -1,1 +1,1 @@
-[🔗 할일관리 앱(타입스크립트 version) 바로가기]( https://minhyeong7.github.io/TodoApp-TS/)
+[🔗 할일관리 앱(타입스크립트 version) 바로가기](https://todo-app-ts-jet-ten.vercel.app/)
